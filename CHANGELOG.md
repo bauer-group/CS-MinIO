@@ -4,6 +4,16 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.9.22](https://github.com/bauer-group/CS-MinIO/compare/v0.9.21...v0.9.22) (2026-12-05)
+
+### 🔧 Maintenance
+
+* **deps:** update base image node-alpine [skip ci] ([4763dd5](https://github.com/bauer-group/CS-MinIO/commit/4763dd51162b1aab4a8e3877723cd2285c3fe532))
+* update Dockerfile version to 0.9.21 ([89c380c](https://github.com/bauer-group/CS-MinIO/commit/89c380c5eec476b4953bb9c9d9e00dd581d2a229))
+* update Dockerfile version to 0.9.21 ([73813db](https://github.com/bauer-group/CS-MinIO/commit/73813dbf1feb579a32cf00af9c09da8e15cb1fd4))
+* update Dockerfile version to 0.9.21 ([f2c08e7](https://github.com/bauer-group/CS-MinIO/commit/f2c08e74d9765170a2c0b3f37db7c86ef5e54621))
+* update Dockerfile version to 0.9.21 ([42e76a9](https://github.com/bauer-group/CS-MinIO/commit/42e76a93d1a2ccc3f3bb66f8f29a100821c5b9a8))
+
 ## [0.9.21](https://github.com/bauer-group/CS-MinIO/compare/v0.9.20...v0.9.21) (2026-11-14)
 
 ### 🔧 Maintenance
