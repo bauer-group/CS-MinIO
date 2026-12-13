@@ -4,6 +4,19 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.9.26](https://github.com/bauer-group/CS-MinIO/compare/v0.9.25...v0.9.26) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **docker:** bump alpine from 3.24 to 3.25 in /src/minio ([#6](https://github.com/bauer-group/CS-MinIO/issues/6)) ([e0b030a](https://github.com/bauer-group/CS-MinIO/commit/e0b030ad3cd682262e1ef1dc086e0861cc0f66a2))
+
+### 🔧 Maintenance
+
+* update Dockerfile version to 0.9.25 ([258e007](https://github.com/bauer-group/CS-MinIO/commit/258e0071a84406445ea720e93864d230b4578c34))
+* update Dockerfile version to 0.9.25 ([1dd3e03](https://github.com/bauer-group/CS-MinIO/commit/1dd3e038360ba7cd8278fa0cd988cec53c5ce4da))
+* update Dockerfile version to 0.9.25 ([580fe40](https://github.com/bauer-group/CS-MinIO/commit/580fe402ad17fb9696d2df6a4acc5bcf1728646f))
+* update Dockerfile version to 0.9.25 ([d0fc850](https://github.com/bauer-group/CS-MinIO/commit/d0fc850556df1242357e735c822ec4f444e4f942))
+
 ## [0.9.25](https://github.com/bauer-group/CS-MinIO/compare/v0.9.24...v0.9.25) (2026-12-13)
 
 ### 🔧 Maintenance
