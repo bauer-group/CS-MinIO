@@ -4,6 +4,16 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.9.27](https://github.com/bauer-group/CS-MinIO/compare/v0.9.26...v0.9.27) (2026-12-17)
+
+### 🔧 Maintenance
+
+* **deps:** update base image golang-alpine, golang-alpine-init, golang-alpine-console, node-alpine, python-alpine, python-alpine-init, alpine-server [skip ci] ([6bb8a60](https://github.com/bauer-group/CS-MinIO/commit/6bb8a607a16fb519f5032a1c4703ab956e188598))
+* update Dockerfile version to 0.9.26 ([ec0c174](https://github.com/bauer-group/CS-MinIO/commit/ec0c17488479a8351a14f812123f2bd275a9ba9e))
+* update Dockerfile version to 0.9.26 ([7b9c797](https://github.com/bauer-group/CS-MinIO/commit/7b9c7970be892da42730ffad37d69401d8456b06))
+* update Dockerfile version to 0.9.26 ([68e8580](https://github.com/bauer-group/CS-MinIO/commit/68e8580d87454e83443dff8001421878a8b89c29))
+* update Dockerfile version to 0.9.26 ([ebb870f](https://github.com/bauer-group/CS-MinIO/commit/ebb870f6e58d9bb226b64d8bc30681c6ebfc5246))
+
 ## [0.9.26](https://github.com/bauer-group/CS-MinIO/compare/v0.9.25...v0.9.26) (2026-12-13)
 
 ### 🐛 Bug Fixes
